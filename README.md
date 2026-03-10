@@ -1,16 +1,74 @@
-# React + Vite
+# Weather Now
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive weather forecast web application built with React and Vite. Search any city worldwide and instantly get real-time current conditions, an hourly breakdown, and a 7-day daily forecast — all powered by the free Open-Meteo API.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- **City Search** — Look up weather for any city in the world.
+- **Current Conditions** — Displays temperature, apparent temperature, humidity, precipitation, and wind speed.
+- **Hourly Forecast** — Hour-by-hour temperature and weather conditions for the current day.
+- **7-Day Daily Forecast** — Daily high/low temperatures with weather condition icons.
+- **Unit Toggle** — Switch between Celsius (°C) and Fahrenheit (°F) at any time; data re-fetches automatically.
+- **Weather Themes** — UI adapts with condition-mapped visuals (sunny, rainy, snowy, stormy, etc.).
+- **Default City** — Loads Chennai on startup as a default location.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Technology | Purpose |
+|---|---|
+| [React 19](https://react.dev/) | UI library |
+| [Vite 7](https://vitejs.dev/) | Build tool & dev server |
+| [Open-Meteo API](https://open-meteo.com/) | Free weather & geocoding data |
+| ESLint | Code linting |
+
+---
+
+## Project Structure
+
+Weather-App/
+├── public/ # Static public assets
+├── src/
+│ ├── App.jsx # Root component — state, API logic, layout
+│ ├── App.css # App-level styles
+│ ├── index.css # Global styles
+│ ├── main.jsx # React DOM entry point
+│ ├── components/
+│ │ ├── Header.jsx # Logo + unit toggle dropdown
+│ │ ├── Hero.jsx # Search bar section
+│ │ ├── Main.jsx # Main layout wrapper
+│ │ ├── CurrentWeather.jsx # Current conditions card
+│ │ ├── HourlyForecast.jsx # Hourly forecast strip
+│ │ └── DailyForecast.jsx # 7-day forecast list
+│ └── assets/
+│ ├── images/ # SVG icons and logo
+│ └── fonts/ # Custom fonts
+├── index.html # HTML entry point
+├── vite.config.js # Vite configuration
+├── eslint.config.js # ESLint configuration
+└── package.json # Project metadata and dependencies
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) v18 or higher
+- npm v9 or higher
+
+### Installation
+
+```bash
+# Clone the repository
+git clone <your-repo-url>
+cd Weather-App
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
