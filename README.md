@@ -2,6 +2,9 @@
 
 A responsive weather forecast web application built with React and Vite. Search any city worldwide and instantly get real-time current conditions, an hourly breakdown, and a 7-day daily forecast — all powered by the free Open-Meteo API.
 
+
+**[Live Demo](https://jeya-surya.github.io/React-Weather-App/)**
+
 ---
 
 ## Features
