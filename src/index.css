@@ -1,0 +1,79 @@
+/* Font Face Declarations */
+@font-face {
+    font-display: swap;
+    font-family: 'DM Sans';
+    font-style: normal;
+    font-weight: 300;
+    src: url('./assets/fonts/dm-sans-v16-latin-300.woff2') format('woff2');
+}
+
+@font-face {
+    font-display: swap;
+    font-family: 'DM Sans';
+    font-style: normal;
+    font-weight: 500;
+    src: url('./assets/fonts/dm-sans-v16-latin-500.woff2') format('woff2');
+}
+
+@font-face {
+    font-display: swap;
+    font-family: 'DM Sans';
+    font-style: normal;
+    font-weight: 600;
+    src: url('./assets/fonts/dm-sans-v16-latin-600.woff2') format('woff2');
+}
+
+@font-face {
+    font-display: swap;
+    font-family: 'DM Sans';
+    font-style: italic;
+    font-weight: 600;
+    src: url('./assets/fonts/dm-sans-v16-latin-600italic.woff2') format('woff2');
+}
+
+@font-face {
+    font-display: swap;
+    font-family: 'DM Sans';
+    font-style: normal;
+    font-weight: 700;
+    src: url('./assets/fonts/dm-sans-v16-latin-700.woff2') format('woff2');
+}
+
+@font-face {
+    font-display: swap;
+    font-family: 'Bricolage Grotesque';
+    font-style: normal;
+    font-weight: 700;
+    src: url('./assets/fonts/bricolage-grotesque-v8-latin-700.woff2') format('woff2');
+}
+
+/* Global Styles */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+body {
+    background-color: hsl(243, 96%, 9%);
+    color: white;
+    font-family: "DM Sans", Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    line-height: 1.2;
+    padding-block-end: 80px;
+}
+
+h1 {
+    font-family: "Bricolage Grotesque", Arial, Helvetica, sans-serif;
+}
+
+input, button, textarea, select {
+    font: inherit;
+    border: none;
+}
