@@ -29,27 +29,28 @@ A responsive weather forecast web application built with React and Vite. Search 
 
 ## Project Structure
 
+```
 Weather-App/
-├── public/ # Static public assets
+├── public/                      # Static public assets
 ├── src/
-│ ├── App.jsx # Root component — state, API logic, layout
-│ ├── App.css # App-level styles
-│ ├── index.css # Global styles
-│ ├── main.jsx # React DOM entry point
-│ ├── components/
-│ │ ├── Header.jsx # Logo + unit toggle dropdown
-│ │ ├── Hero.jsx # Search bar section
-│ │ ├── Main.jsx # Main layout wrapper
-│ │ ├── CurrentWeather.jsx # Current conditions card
-│ │ ├── HourlyForecast.jsx # Hourly forecast strip
-│ │ └── DailyForecast.jsx # 7-day forecast list
-│ └── assets/
-│ ├── images/ # SVG icons and logo
-│ └── fonts/ # Custom fonts
-├── index.html # HTML entry point
-├── vite.config.js # Vite configuration
-├── eslint.config.js # ESLint configuration
-└── package.json # Project metadata and dependencies
+│   ├── App.jsx                  # Root component — state, API logic, routing
+│   ├── App.css                  # App-level styles
+│   ├── index.css                # Global styles
+│   ├── main.jsx                 # React DOM entry point
+│   ├── components/
+│   │   ├── Header.jsx           # Logo + unit toggle dropdown
+│   │   ├── Hero.jsx             # Search bar
+│   │   ├── CurrentWeather.jsx   # Current conditions card
+│   │   ├── HourlyForecast.jsx   # Hourly forecast strip
+│   │   └── DailyForecast.jsx    # 7-day forecast list
+│   └── assets/
+│       ├── images/              # SVG icons and logo
+│       └── fonts/               # Custom fonts
+├── index.html                   # HTML entry point
+├── vite.config.js               # Vite configuration
+├── eslint.config.js             # ESLint configuration
+└── package.json                 # Project metadata and dependencies
+```
 
 ---
 
